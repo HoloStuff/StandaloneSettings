@@ -3,7 +3,7 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
         android:title="Display">
 
-    <com.techno.settings.BrightnessPreference
+    <com.clockiscool.standalone.settings.BrightnessPreference
             android:key="brightness"
             android:title="Brightness"
             android:dialogTitle="Brightness"

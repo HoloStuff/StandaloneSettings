@@ -1,4 +1,4 @@
-HoloSettings - Android 4.x Settings app port
+# StandaloneSettings - Android 4.x-5.x Settings app port
 ## How do I install this app?
 You can do the following things:
 1. Building it yourself (requires AGP 8.1 to build)
@@ -13,3 +13,4 @@ Not now yet, considering I just finished this app.
 Uninstall the older versions to use the newer version, since the older versions are obsolete. (additionally, you can install the versions alongside themselves because they use a different package ID)
 # Additional Info
 ### This project is *NOT* affiliated and/or endorsed by Google LLC.
+im too lazy to ask ai to improve this readme rofl

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    package="com.techno.settings">
-    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="24" />
+    xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
@@ -35,7 +33,7 @@
         <receiver android:name=".PowerWidget" android:exported="true" android:label="Power control">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="com.techno.settings.widget.TOGGLE" />
+                <action android:name="com.clockiscool.standalone.settings.widget.TOGGLE" />
                 <action android:name="android.net.wifi.WIFI_STATE_CHANGED" />
                 <action android:name="android.bluetooth.adapter.action.STATE_CHANGED" />
                 <action android:name="android.location.MODE_CHANGED" />
@@ -49,7 +47,7 @@
         <activity android:name=".AppsActivity" android:exported="false" android:label="Apps" />
         <activity android:name=".DataUsageActivity" android:exported="false" android:label="Data usage" />
 
-        <!-- Launcher icon: Launcher43 (Android 4.3 icon) is on by default; "Turn on Android 4.4's Settings" swaps to Launcher44. -->
+        <!-- Launcher icon: Launcher43 (4.3), Launcher44 (4.4), or Launcher50 (5.0 Experimental). -->
         <activity-alias android:name=".Launcher43" android:targetActivity=".SettingsActivity"
             android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher" android:label="Settings">
             <intent-filter>
@@ -59,6 +57,13 @@
         </activity-alias>
         <activity-alias android:name=".Launcher44" android:targetActivity=".SettingsActivity"
             android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_44" android:label="Settings">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name=".Launcher50" android:targetActivity=".SettingsActivity"
+            android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_50" android:label="Settings">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

@@ -4,7 +4,7 @@
         android:title="Sound"
         android:key="sound_settings">
 
-    <com.techno.settings.VolumesPreference
+    <com.clockiscool.standalone.settings.VolumesPreference
             android:key="ring_volume"
             android:title="Volumes"
             android:dialogTitle="Volumes"
@@ -18,7 +18,7 @@
             android:key="category_calls_and_notification"
             android:title="Call ringtone &amp; vibrate" />
 
-    <com.techno.settings.SystemRingtonePreference
+    <com.clockiscool.standalone.settings.SystemRingtonePreference
             android:key="ringtone"
             android:title="Phone ringtone"
             android:dialogTitle="Phone ringtone"
@@ -32,7 +32,7 @@
 
     <PreferenceCategory android:title="System" />
 
-    <com.techno.settings.SystemRingtonePreference
+    <com.clockiscool.standalone.settings.SystemRingtonePreference
             android:key="notification_sound"
             android:title="Default notification sound"
             android:dialogTitle="Default notification sound"

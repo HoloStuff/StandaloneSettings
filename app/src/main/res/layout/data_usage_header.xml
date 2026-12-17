@@ -11,7 +11,7 @@
         android:paddingLeft="16dp" android:paddingRight="16dp" android:textSize="28sp" />
     <TextView android:id="@+id/total_label" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:paddingLeft="16dp" android:paddingRight="16dp" android:textAppearance="?android:attr/textAppearanceSmall" />
-    <com.techno.settings.DataChartView android:id="@+id/chart" android:layout_width="match_parent"
+    <com.clockiscool.standalone.settings.DataChartView android:id="@+id/chart" android:layout_width="match_parent"
         android:layout_height="140dp" android:layout_margin="16dp" />
     <Button android:id="@+id/btn_usage_access" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:text="Allow usage access to see data usage"

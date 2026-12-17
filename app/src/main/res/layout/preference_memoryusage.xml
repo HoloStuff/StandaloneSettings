@@ -6,7 +6,7 @@
     android:minHeight="?android:attr/listPreferredItemHeight"
     android:gravity="center_vertical"
     android:paddingStart="16dp" android:paddingEnd="16dp">
-    <com.techno.settings.PercentageBarChart
+    <com.clockiscool.standalone.settings.PercentageBarChart
         android:id="@+id/percentage_bar_chart"
         android:layout_width="match_parent" android:layout_height="32dip"
         android:gravity="center_vertical"

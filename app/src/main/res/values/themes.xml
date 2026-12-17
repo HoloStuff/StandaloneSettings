@@ -11,4 +11,13 @@
         <item name="android:actionBarStyle">@style/ActionBarSettings44</item>
         <item name="wifi_signal">@drawable/wifi_signal_dark</item>
     </style>
+
+    <!-- Android 5.0 look (Experimental): AOSP 5.0 Material Light with Blue Grey 900 ActionBar & Teal 500 accent. -->
+    <style name="Theme.Settings50" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">#ff263238</item>
+        <item name="android:colorPrimaryDark">#ff21272b</item>
+        <item name="android:colorAccent">#ff009688</item>
+        <item name="android:statusBarColor">#ff21272b</item>
+        <item name="wifi_signal">@drawable/wifi_signal_dark</item>
+    </style>
 </resources>
